@@ -1,0 +1,16 @@
+{
+  "name": "student-management-backend",
+  "version": "1.0.0",
+  "description": "Express.js CRUD backend for the Student Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "mysql2": "^3.26.1"
+  }
+}
